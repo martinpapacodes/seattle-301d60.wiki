@@ -1,0 +1,1 @@
+Partials makes templating easier for reusing code that has the same view for multiple html in a project. For example, when we have a website, most pages has the same header, nav bar, and footer. When partials are implemented, it also makes maintaining easier because you only have to change the code in the partial.
