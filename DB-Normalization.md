@@ -11,3 +11,6 @@ Normal forms:
 3: 3NF
 4: BCNF(Boyce and Codd)
 5: 4NF
+
+Reference:
+https://www.studytonight.com/dbms/database-normalization.php
