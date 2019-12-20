@@ -1,0 +1,3 @@
+Diversity in any organization is beneficial in many ways. I am speaking from my work experience when I was in the US army which is one of the most diverse organizations. One of the benefits is variety of different perspectives. When there is diversity whether its age, sex, or race, that means there are diverse perspectives to solve a solution. Another benefits is increase in creativity, people come from different cultures and upbringing which results to more creativity as a whole.
+
+https://www.talentlyft.com/en/blog/article/244/top-10-benefits-of-diversity-in-the-workplace-infographic-included
